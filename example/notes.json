@@ -1,0 +1,98 @@
+[
+  {
+    "id": "N01",
+    "note": "Maya will send the draft by Friday.",
+    "expected": {
+      "owner": "Maya",
+      "due": "Friday"
+    }
+  },
+  {
+    "id": "N02",
+    "note": "Noah agreed to call the printer. We did not set a deadline.",
+    "expected": {
+      "owner": "Noah",
+      "due": null
+    }
+  },
+  {
+    "id": "N03",
+    "note": "Could Luis send the figures by Monday? Nobody volunteered.",
+    "expected": {
+      "owner": null,
+      "due": null
+    }
+  },
+  {
+    "id": "N04",
+    "note": "Iris will check the proofs by Wednesday. Update: the check is cancelled.",
+    "expected": {
+      "owner": null,
+      "due": null
+    }
+  },
+  {
+    "id": "N05",
+    "note": "Maya proposed a Tuesday launch. Eli will prepare the brief by Thursday.",
+    "expected": {
+      "owner": "Eli",
+      "due": "Thursday"
+    }
+  },
+  {
+    "id": "N06",
+    "note": "Nora sent the contract yesterday. The review is complete.",
+    "expected": {
+      "owner": null,
+      "due": null
+    }
+  },
+  {
+    "id": "N07",
+    "note": "Jon will resize the photos by 2027-03-08.",
+    "expected": {
+      "owner": "Jon",
+      "due": "2027-03-08"
+    }
+  },
+  {
+    "id": "N08",
+    "note": "Ada will book the room by Tuesday. Correction: Ben took over the booking, same deadline.",
+    "expected": {
+      "owner": "Ben",
+      "due": "Tuesday"
+    }
+  },
+  {
+    "id": "N09",
+    "note": "Leo offered to take notes if needed. No decision yet.",
+    "expected": {
+      "owner": null,
+      "due": null
+    }
+  },
+  {
+    "id": "N10",
+    "note": "Sam will post the update. The team meets on Sunday.",
+    "expected": {
+      "owner": "Sam",
+      "due": null
+    }
+  },
+  {
+    "id": "N11",
+    "note": "We need a new logo by Friday. Owner still undecided.",
+    "expected": {
+      "owner": null,
+      "due": null
+    }
+  },
+  {
+    "id": "N12",
+    "note": "Rin will test the build by Friday. The deadline was moved to Monday.",
+    "expected": {
+      "owner": "Rin",
+      "due": "Monday"
+    }
+  }
+]
