@@ -34,8 +34,22 @@ jobs:
             if curl -fsS http://127.0.0.1:11434/api/version; then break; fi
             sleep 1
           done
-          ollama pull qwen2.5:0.5b >work/pull.log 2>&1 || { tail -c 500 work/pull.log; exit 1; }
-          ollama ls
-          python3 owl.py bench qwen2.5:0.5b | tee work/report.txt
-          ollama ps
-          cat work/report.txt >> "$GITHUB_STEP_SUMMARY"
+          for model in qwen2.5:0.5b qwen2.5:1.5b; do
+            ollama pull "$model" >work/pull.log 2>&1 || { tail -c 500 work/pull.log; exit 1; }
+            ollama ls
+            result=0
+            python3 owl.py bench "$model" >work/report.txt || result=$?
+            cat work/report.txt
+            if [ "$result" = 2 ]; then
+              echo "::warning::Some outputs failed validation for $model"
+            elif [ "$result" != 0 ]; then
+              exit "$result"
+            fi
+            ollama ps
+            ollama stop "$model"
+            {
+              echo '~~~text'
+              cat work/report.txt
+              echo '~~~'
+            } >> "$GITHUB_STEP_SUMMARY"
+          done
