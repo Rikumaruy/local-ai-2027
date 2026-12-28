@@ -22,10 +22,10 @@ This guide shows you how to run a language model on your own computer, measure t
 
 ## Quick start
 
-Install [Python 3.11 or newer](https://www.python.org/downloads/). Clone this repository or [download the ZIP](https://github.com/metamorphicc/local-ai-2027/archive/refs/heads/main.zip) and open a terminal in the extracted folder. If your system uses `python3` or `py`, substitute it for `python` below.
+Install [Python 3.11 or newer](https://www.python.org/downloads/). Clone this repository or [download the ZIP](https://github.com/Rikumaruy/local-ai-2027/archive/refs/heads/main.zip) and open a terminal in the extracted folder. If your system uses `python3` or `py`, substitute it for `python` below.
 
 ```bash
-git clone https://github.com/metamorphicc/local-ai-2027.git
+git clone https://github.com/Rikumaruy/local-ai-2027.git
 cd local-ai-2027
 python owl.py inspect
 python owl.py size 8 4

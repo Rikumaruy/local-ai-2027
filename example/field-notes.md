@@ -1,6 +1,6 @@
 # A small model on a hosted CPU
 
-[Full run and logs](https://github.com/metamorphicc/local-ai-2027/actions/runs/52321005667) · [Input notes](notes.json) · [Code at the time](https://github.com/metamorphicc/local-ai-2027/blob/cb24c45/owl.py)
+[Full run and logs](https://github.com/Rikumaruy/local-ai-2027/actions/runs/52321005667) · [Input notes](notes.json) · [Code at the time](https://github.com/Rikumaruy/local-ai-2027/blob/cb24c45/owl.py)
 
 I gave Qwen 2.5 0.5B twelve short meeting notes. The job was to extract the final owner and deadline, leaving both blank when nobody had agreed to act. It returned five exact matches.
 
